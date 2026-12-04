@@ -1,0 +1,218 @@
+:root { color-scheme: light; }
+
+.mc-shell { --aura-app-layout-inset: 0px; }
+.mc-header {
+  box-sizing: border-box;
+  width: 100%;
+  align-items: center;
+  gap: var(--vaadin-gap-s);
+}
+.mc-brand, .mc-login-brand, .mc-form-section { font-weight: 600; }
+.mc-account { margin-inline-start: auto; min-width: 0; }
+.mc-identity { overflow-wrap: anywhere; }
+.mc-nav vaadin-side-nav { width: 100%; }
+
+.mc-page {
+  box-sizing: border-box;
+  min-width: 0;
+  width: 100%;
+  max-width: 90rem;
+  margin-inline: auto;
+  padding: var(--vaadin-padding-l);
+}
+.mc-page h1, .mc-page h2 { margin-block: 0; overflow-wrap: anywhere; }
+.mc-page-toolbar {
+  width: 100%;
+  justify-content: space-between;
+}
+.mc-page > vaadin-horizontal-layout, .mc-filter-bar {
+  flex-wrap: wrap;
+  min-width: 0;
+  max-width: 100%;
+}
+.mc-page > vaadin-horizontal-layout > *, .mc-filter-bar > *, .mc-data-grid {
+  min-width: 0;
+  max-width: 100%;
+}
+.mc-cabinet-grid, .mc-dashboard-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--vaadin-gap-m);
+}
+.mc-metrics {
+  box-sizing: border-box;
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  border: 1px solid var(--vaadin-border-color-secondary);
+  border-radius: var(--vaadin-radius-m);
+  margin-block: var(--vaadin-gap-m);
+  overflow: clip;
+}
+.mc-metrics > div {
+  display: grid;
+  gap: var(--vaadin-gap-xs);
+  padding: var(--vaadin-padding-m);
+  background: var(--aura-surface-color);
+}
+.mc-metric-value { font-size: var(--vaadin-font-size-xl, 1.5rem); font-weight: 600; }
+.mc-dashboard-links { margin-block-start: var(--vaadin-gap-s); }
+
+.mc-login { box-sizing: border-box; min-height: 100dvh; }
+.mc-login-card { box-sizing: border-box; width: min(100%, 24rem); }
+.mc-login-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--vaadin-gap-s);
+  margin-block-end: var(--vaadin-gap-m);
+}
+.mc-login-card vaadin-login-form { width: 100%; }
+
+.mc-page > .mc-calendar {
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: var(--vaadin-gap-m);
+  align-items: start;
+}
+.mc-calendar .mc-module {
+  padding: var(--vaadin-padding-m);
+  border: 1px solid var(--vaadin-border-color-secondary);
+  border-radius: var(--vaadin-radius-m);
+  overflow-wrap: anywhere;
+}
+.mc-row-actions { flex-wrap: wrap; }
+.mc-chart-row { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 4px 12px; margin-block-end: 12px; }
+.mc-chart-track { grid-column: 1 / -1; height: 8px; border-radius: var(--vaadin-radius-s); background: var(--vaadin-border-color-secondary); }
+.mc-chart-bar { height: 100%; border-radius: inherit; background: var(--aura-accent-color); }
+
+.mc-dialog::part(content) { min-width: 0; overflow-wrap: anywhere; }
+.mc-dialog::part(footer) { flex-wrap: wrap; }
+.mc-form { width: min(82vw, 40rem); max-width: 100%; }
+.mc-form > * { min-width: 0; max-width: 100%; }
+.mc-form-section { margin-block-start: var(--vaadin-gap-s); }
+.mc-data-grid { width: 100%; }
+.mc-data-grid::part(body-cell) { white-space: normal; overflow-wrap: anywhere; }
+
+@media (max-width: 479px) {
+  .mc-page { padding: var(--vaadin-padding-s); }
+  .mc-identity { display: none; }
+}
+.mc-field-error, .mc-status[data-status="CANCELLED"], .mc-status[data-status="NO_SHOW"] {
+  color: var(--vaadin-text-color-error);
+}
+.mc-status[data-status="IN_PROGRESS"] { color: var(--aura-accent-text-color); }
+.mc-schedule-day, .mc-summary-item {
+  background: var(--aura-surface-color);
+  border: 1px solid var(--vaadin-border-color-secondary);
+  border-radius: var(--vaadin-radius-m);
+}
+.mc-summary-item { padding: var(--vaadin-padding-m); }
+
+.mc-shell {
+  --aura-app-layout-inset: 10px;
+  --vaadin-app-layout-drawer-background: var(--aura-background-color);
+}
+.mc-drawer-brand, .mc-login-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--vaadin-gap-s);
+  font-weight: 650;
+}
+.mc-drawer-brand { padding-block: var(--vaadin-padding-s); }
+.mc-medical-mark, .mc-symbol {
+  box-sizing: content-box;
+  width: 1.1rem;
+  height: 1.1rem;
+  padding: .45rem;
+  border-radius: var(--vaadin-radius-m);
+  color: white;
+  background: var(--aura-accent-color);
+}
+.mc-nav > vaadin-side-nav + vaadin-side-nav {
+  border-top: 1px solid var(--vaadin-border-color-secondary);
+  padding-top: var(--vaadin-padding-s);
+}
+.mc-page { gap: var(--vaadin-gap-m); }
+.mc-page-toolbar { margin-bottom: var(--vaadin-gap-xs); }
+.mc-secondary-text { color: var(--vaadin-text-color-secondary); margin: 0; }
+.mc-metrics { border: 0; gap: var(--vaadin-gap-m); overflow: visible; margin-block: 0; }
+.mc-metrics > div, .mc-dashboard-panel, .mc-table-panel {
+  box-sizing: border-box;
+  border: 1px solid var(--vaadin-border-color-secondary);
+  border-radius: var(--vaadin-radius-m);
+  background: var(--aura-surface-color);
+  min-width: 0;
+}
+.mc-metrics > div, .mc-dashboard-panel { padding: var(--vaadin-padding-m); }
+.mc-metric-icon { color: var(--aura-accent-text-color); margin-block-end: 4px; }
+.mc-metric-value { font-size: clamp(1.6rem, 3vw, 2.2rem); line-height: 1.15; }
+.mc-dashboard-panels {
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(12rem, 1fr);
+  gap: var(--vaadin-gap-m);
+}
+.mc-dashboard-panel h2 { font-size: 1rem; margin-block-end: var(--vaadin-gap-m); }
+.mc-dashboard-links { display: grid; align-content: start; margin: 0; }
+.mc-dashboard-links a { width: fit-content; }
+.mc-table-panel { width: 100%; }
+.mc-table-panel > vaadin-horizontal-layout {
+  box-sizing: border-box;
+  width: 100%;
+  padding: var(--vaadin-padding-s);
+  flex-wrap: wrap;
+}
+.mc-table-panel > vaadin-grid { border-inline: 0; border-radius: 0; }
+.mc-pagination { box-sizing: border-box; width: 100%; justify-content: flex-start; align-items: center; flex-wrap: wrap; }
+.mc-patient-cell { display: grid; gap: 2px; padding-block: 4px; }
+.mc-patient-cell > span:first-child { font-weight: 600; }
+.mc-patient-cell > span:last-child { font-size: .85rem; }
+.mc-patient-active, .mc-patient-archived {
+  display: inline-block;
+  padding: .12em .65em;
+  border: 1px solid color-mix(in srgb, currentColor 20%, transparent);
+  border-radius: 1em;
+  font-size: .85rem;
+}
+.mc-patient-active { color: #176745; background: #eaf5ee; }
+.mc-patient-archived { color: var(--vaadin-text-color-secondary); }
+@media (max-width: 767px) {
+  .mc-shell { --aura-app-layout-inset: 0px; }
+  .mc-dashboard-panels { grid-template-columns: minmax(0, 1fr); }
+}
+
+.mc-login {
+  align-items: flex-start;
+  background: #193550;
+  position: relative;
+}
+.mc-login::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 0 39%;
+  background: url("./medical-login.jpg") center / cover;
+}
+.mc-login-card {
+  position: relative;
+  width: 39%;
+  min-width: min(100%, 20rem);
+  min-height: 100dvh;
+  display: grid;
+  align-items: center;
+  align-content: center;
+  background: #fafbfd;
+  color-scheme: light;
+}
+.mc-login-card .mc-login-brand { margin: 0 0 1.5rem; color: #172f49; font-size: clamp(1.7rem, 3vw, 2.5rem); letter-spacing: .035em; }
+.mc-login-card vaadin-login-form { max-width: 24rem; margin-inline: auto; }
+.mc-login-card vaadin-login-form-wrapper::part(form) { background: transparent; }
+.mc-report-chart { width: 100%; }
+.mc-report-chart .mc-chart-track { height: .7rem; }
+.mc-report-chart .mc-chart-row > span:last-of-type { font-variant-numeric: tabular-nums; }
+@media (max-width: 600px) {
+  .mc-login { justify-content: flex-end; }
+  .mc-login::before { inset: 0 0 auto; height: 24dvh; }
+  .mc-login-card { width: 100%; min-height: 76dvh; margin-top: 24dvh; }
+}

@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: medical-center
+  profiles:
+    default: postgres
+  jpa:
+    open-in-view: false
+app:
+  business-time-zone: Europe/Kyiv
+server:
+  servlet:
+    session:
+      timeout: 30m
+      cookie:
+        http-only: true
+        same-site: lax

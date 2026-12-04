@@ -1,0 +1,16 @@
+.git
+.idea
+.vscode
+target
+node_modules
+.env
+.env.*
+*.log
+backups
+*.dump
+*.backup
+.mvn/local-repository
+.mvn/user-home
+docs
+scripts
+src/test

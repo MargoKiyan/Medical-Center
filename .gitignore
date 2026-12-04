@@ -1,0 +1,23 @@
+target/
+.env
+.env.*
+!.env.example
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*~
+node_modules/
+backups/
+*.dump
+*.backup
+.mvn/local-repository/
+.mvn/user-home/
+
+src/main/frontend/generated/
+# Незмінна локальна історична копія містить відкриті навчальні облікові дані.
+scripts/sql/demo_data.sql

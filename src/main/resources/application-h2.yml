@@ -1,0 +1,19 @@
+# Лише допоміжні тести; H2 має Maven scope test.
+spring:
+  datasource:
+    url: jdbc:h2:mem:medical_center_test;DB_CLOSE_ON_EXIT=FALSE
+    username: sa
+    password: ""
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+  flyway:
+    enabled: false
+  sql:
+    init:
+      mode: never
