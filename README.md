@@ -9,7 +9,7 @@
 
 1. Встановіть Docker Desktop/Engine з Compose. Створіть локальний `.env` із `.env.example` і задайте власний `DB_PASSWORD`; не додавайте файл до Git.
 2. Для двох контейнерів виконайте `docker compose --profile container up -d --build --wait`. Застосунок буде на `http://localhost:8080`, PostgreSQL прив’язано тільки до `127.0.0.1:5432`. Для іншого порту задайте `APP_PORT` або `DB_PORT` у локальному середовищі.
-3. При першому старті Flyway застосовує V1–V5. База не містить користувачів; окреме одноразове наповнення синтетичними даними та створення першого адміністратора описані в [інструкції розгортання](docs/development/deployment-guide.md). Не запускайте demo SQL повторно.
+3. При першому старті Flyway застосовує V1–V5. База не містить користувачів; Не запускайте demo SQL повторно.
 4. Для IDE запускайте `docker compose up -d --wait db` і застосунок з JDK 27 та змінними `DB_URL`, `DB_USER`, `DB_PASSWORD`; Compose `.env` сам по собі не передає їх локальному Java-процесу.
 
 ER-діаграма: [SVG](docs/database/medical_center_erd.svg).
